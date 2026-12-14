@@ -1,0 +1,23 @@
+name: CI - Build and Tests
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Pobierz kod z repozytorium
+        uses: actions/checkout@v4
+
+      - name: Konfiguracja CMake
+        run: cmake -B build
+
+      - name: Budowanie projektu i testow
+        run: cmake --build build
+
+      - name: Uruchomienie testow jednostkowych
+        run: ctest --test-dir build --output-on-failure
