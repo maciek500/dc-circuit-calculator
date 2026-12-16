@@ -41,3 +41,5 @@ ctest --test-dir build --output-on-failure
 | `CMakeLists.txt` (GoogleTest), `tests/test_rezystor.cpp` | Gemini | Wygenerowano konfigurację `FetchContent` oraz 3 testy jednostkowe (użyto bez zmian); zweryfikowano lokalnym uruchomieniem `ctest`. |
 | `.github/workflows/ci.yml`, `.github/workflows/release.yml` | Gemini | Wygenerowano konfigurację pipeline'ów CI/CD (użyto bez zmian); zweryfikowano uruchomieniem w GitHub Actions. |
 | `README.md` | Gemini | Wygenerowano szablon dokumentacji z instrukcją budowania i rejestrem LLM; sprawdzono zgodność z wymaganiami projektu. |
+## Historia wersji
+- `v0.1.0` – szkielet projektu, klasa abstrakcyjna `ElementObwodu`, klasa `Rezystor`, testy GoogleTest oraz pipeline'y CI/CD.
