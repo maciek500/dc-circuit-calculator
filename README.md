@@ -43,3 +43,4 @@ ctest --test-dir build --output-on-failure
 | `README.md` | Gemini | Wygenerowano szablon dokumentacji z instrukcją budowania i rejestrem LLM; sprawdzono zgodność z wymaganiami projektu. |
 ## Historia wersji
 - `v0.1.0` – szkielet projektu, klasa abstrakcyjna `ElementObwodu`, klasa `Rezystor`, testy GoogleTest oraz pipeline'y CI/CD.
+- `v0.1.1` – weryfikacja pipeline'u wydawniczego (I punkt kontrolny).
